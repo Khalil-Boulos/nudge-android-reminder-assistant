@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Nudge</string>
+    <string name="tile_label">New reminder</string>
+    <string name="process_text_label">Remind me</string>
+    <string name="shortcut_new">New reminder</string>
+    <string name="shortcut_new_long">Write a new reminder</string>
+    <string name="shortcut_speak">Speak</string>
+    <string name="shortcut_speak_long">Speak a reminder</string>
+</resources>

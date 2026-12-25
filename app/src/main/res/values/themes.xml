@@ -1,0 +1,22 @@
+<resources>
+    <style name="Theme.Nudge" parent="Theme.Nudge.Base">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:colorAccent">@color/brand</item>
+    </style>
+
+    <style name="Theme.Nudge.Base" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.Nudge.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/window_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.Nudge</item>
+    </style>
+
+    <!-- For sheets shown on top of whatever the user is doing. -->
+    <style name="Theme.Nudge.Overlay" parent="Theme.Nudge">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>

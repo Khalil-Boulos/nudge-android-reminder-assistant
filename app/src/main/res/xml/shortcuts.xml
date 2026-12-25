@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="new"
+        android:icon="@drawable/ic_shortcut_new"
+        android:shortcutLongLabel="@string/shortcut_new_long"
+        android:shortcutShortLabel="@string/shortcut_new">
+        <intent
+            android:action="com.nudge.app.action.CAPTURE"
+            android:targetClass="com.nudge.app.ui.capture.QuickCaptureActivity"
+            android:targetPackage="com.nudge.app" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="speak"
+        android:icon="@drawable/ic_shortcut_speak"
+        android:shortcutLongLabel="@string/shortcut_speak_long"
+        android:shortcutShortLabel="@string/shortcut_speak">
+        <intent
+            android:action="com.nudge.app.action.CAPTURE"
+            android:targetClass="com.nudge.app.ui.capture.QuickCaptureActivity"
+            android:targetPackage="com.nudge.app">
+            <extra android:name="com.nudge.app.extra.VOICE" android:value="true" />
+        </intent>
+    </shortcut>
+</shortcuts>
